@@ -178,3 +178,10 @@ Deliberate differences from the original: no farm, energy or in-app purchases;
 checkpoints are generated from a module's questions (10 mixed, 80% to pass);
 the farm-only achievements are omitted; and the learning features above
 (spaced repetition, analytics, search, notes) are new.
+
+## License
+
+The application code is licensed under the MIT License; see [LICENSE](LICENSE).
+The base curriculum extracted from Learn Rust Easily is not covered by that
+licence. See [THIRD_PARTY.md](THIRD_PARTY.md) for the exception and the
+third-party licences.
